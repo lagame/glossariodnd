@@ -1,6 +1,6 @@
 # Glossário D&D — revisão pública
 
-1928 verbetes com ID. Aprovação editorial em 22 registros. Os demais 1906 estão pendentes.
+1928 verbetes com ID. Aprovação editorial em 23 registros. Os demais 1905 estão pendentes.
 
 PT-BR vigente indica o termo registrado na base de revisão. O estado de aprovação indica quais termos já foram aprovados. Uma proposta continua em revisão enquanto sua aprovação estiver pendente.
 
@@ -1538,7 +1538,7 @@ O traço indica campo sem valor disponível.
 | D1469 | — | bônus de escudo | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
 | D1470 | — | bônus de esquiva | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
 | D1471 | — | bônus de intuição | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
-| D1472 | — | bônus de melhoria ou aprimoramento | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
+| D1472 | Enhancement bonus | bônus de aprimoramento | bônus de aprimoramento | conferido | aprovado pelo usuário | Player’s Handbook (Premium Edition), p. 308 | Com página impressa |
 | D1473 | — | bônus de moral | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
 | D1474 | — | bônus de resistência | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
 | D1475 | — | bônus de sorte | — | conferido | pendente | Livro do Jogador (revisão PT-BR v1.1.1) | Página em revisão |
