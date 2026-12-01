@@ -4,8 +4,11 @@ Vocabulário EN–PT-BR do projeto de revisão de D&D. Cada verbete tem um ID e 
 
 - [Glossário em Markdown](glossario-revisao.md) para consulta.
 - [Termos em TSV](termos.tsv) para busca, automação e consulta por agentes de tradução.
+- [Matriz de checagem psiônica](termos-criticos.tsv) para revisar ações, custos e condições.
 
 Use os termos aprovados como referência editorial. Nos demais registros, trate o termo vigente e qualquer proposta como provisórios. Uma referência em revisão indica que o título ou a página impressa ainda exige confirmação. O TSV preserva as lacunas e os IDs de origem.
+
+Na matriz, **não se aplica** identifica uma checagem de regra. Os termos associados a verbetes mantêm o estado editorial do glossário. Confira primeiro o original em inglês da versão correspondente e use traduções PT-BR como referência de vocabulário.
 
 ## Atualizar o recorte público
 
