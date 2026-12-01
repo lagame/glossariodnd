@@ -1,6 +1,6 @@
 # Glossário D&D — revisão pública
 
-1928 verbetes com ID. Aprovação editorial em 17 registros. Os demais 1911 estão pendentes.
+1928 verbetes com ID. Aprovação editorial em 18 registros. Os demais 1910 estão pendentes.
 
 PT-BR vigente indica o termo registrado na base de revisão. O estado de aprovação indica quais termos já foram aprovados. Uma proposta continua em revisão enquanto sua aprovação estiver pendente.
 
@@ -638,7 +638,7 @@ O traço indica campo sem valor disponível.
 | G0579 | Power resistance / PR | Resistência ao Poder / RP | Resistência ao Poder / RP | conferido | pendente | Expanded Psionics Handbook, p. 62 | Com página impressa |
 | G0580 | Power stone | Pedra de poder | Pedra de poder | conferido | pendente | Expanded Psionics Handbook, p. 168 | Com página impressa |
 | G0581 | Psicrystal | Psicristal | Psicristal | conferido | pendente | Expanded Psionics Handbook, p. 21 | Com página impressa |
-| G0582 | Psion | Psionista | Psionista | conferido | pendente | Expanded Psionics Handbook, p. 17 | Com página impressa |
+| G0582 | Psion | Psiônico | Psiônico | conferido | aprovado pelo usuário | Expanded Psionics Handbook, p. 17 | Com página impressa |
 | G0583 | Psionic | Psiônico | Psiônico | conferido | pendente | Expanded Psionics Handbook, p. 4 | Com página impressa |
 | G0584 | Psionic feat | Talento Psiônico | Talento Psiônico | conferido | pendente | Expanded Psionics Handbook, p. 39 | Com página impressa |
 | G0585 | Psionic focus | Foco psiônico | Foco psiônico | conferido | pendente | Expanded Psionics Handbook, p. 37 | Com página impressa |
