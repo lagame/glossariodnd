@@ -1,6 +1,6 @@
 # Glossário D&D — revisão pública
 
-1928 verbetes com ID. Aprovação editorial em 18 registros. Os demais 1910 estão pendentes.
+1928 verbetes com ID. Aprovação editorial em 19 registros. Os demais 1909 estão pendentes.
 
 PT-BR vigente indica o termo registrado na base de revisão. O estado de aprovação indica quais termos já foram aprovados. Uma proposta continua em revisão enquanto sua aprovação estiver pendente.
 
@@ -650,7 +650,7 @@ O traço indica campo sem valor disponível.
 | G0591 | Soulknife | Lâmina Espiritual | Lâmina Espiritual | conferido | pendente | Expanded Psionics Handbook, p. 17 | Com página impressa |
 | G0592 | Subdiscipline | Subdisciplina | Subdisciplina | conferido | pendente | Expanded Psionics Handbook, p. 56 | Com página impressa |
 | G0593 | Universal item | Item universal | Item universal | conferido | pendente | Expanded Psionics Handbook, p. 171 | Com página impressa |
-| G0594 | Wilder | Instintivo | Instintivo | conferido | pendente | Expanded Psionics Handbook, p. 17 | Com página impressa |
+| G0594 | Wilder | Instintivo | Instintivo | conferido | aprovado pelo usuário | Expanded Psionics Handbook, p. 17 | Com página impressa |
 
 ## 11. Reinos Esquecidos e termos de cenário úteis
 

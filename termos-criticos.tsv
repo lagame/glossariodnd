@@ -41,7 +41,7 @@ Acesso	Shaper	Modelador		em revisão	Shaper qualifica acesso do Psion. Não cada
 Coerência	Clairsentience	Clarissenciência	G0563	pendente	Usar a mesma forma na ficha e no filtro após decisão editorial.	A interface usa Clarividência.
 Coerência	Psychokinesis	Psicocinese	G0588	pendente	Usar a mesma forma na ficha e no filtro após decisão editorial.	A interface usa Psicocinesia.
 Coerência	Psychoportation	Psicoportação	G0590	pendente	Usar a mesma forma na ficha e no filtro após decisão editorial.	A interface usa Psicotransporte.
-Coerência	Wilder	Instintivo	G0594	pendente	Conservar Wilder como chave da classe. O nome exibido em PT segue decisão editorial.	A tradução PT do SRD usa Psion Selvagem.
+Coerência	Wilder	Instintivo	G0594	aprovado pelo usuário	Conservar Wilder como chave da classe. O nome exibido em PT segue decisão editorial.	A tradução PT do SRD usa Psion Selvagem.
 Coerência	Psion	Psiônico	G0582	aprovado pelo usuário	Manter Psion nas chaves e em EN. Usar Psiônico para a classe em PT-BR. Especialidades ficam no acesso.	Psiônico é nome de classe. Em texto corrido, psiônico é adjetivo (G0583).
 Coerência	Display	Exibição	G0566	pendente	É sinal sensorial, como auditivo ou visual, distinto do tempo de manifestação.	Manifestação sensorial é uma proposta de rótulo.
 Coerência	Manifester level / ML	Nível de Manifestador / NM	G0573	pendente	Distinguir nível de manifestador, nível do poder, nível de classe e Dados de Vida.	
