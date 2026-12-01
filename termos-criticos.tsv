@@ -24,7 +24,7 @@ Dano	Energy drain	Dreno de Energia	G0297	pendente	Preservar dreno de energia e n
 Dano	Nonlethal damage	Dano não letal	G0322	pendente	Manter o dano não letal separado do dano normal. Conferir cuidados com cura.	
 Dano	Hit Dice / HD	Dados de Vida / DV	G0100	pendente	Conservar DV como limite quando a regra não usa nível de personagem.	
 Custos	Power points / PP	Pontos de Poder / PP	G0578	pendente	Separar custo base, custo por acesso e incremento de aumento. Preservar o sinal + e o total quando declarado.	
-Custos	Augment	Aprimorar / potencializar por pontos	G0562	pendente	Distinguir o rótulo Aumento do verbo aumentar. Preservar o que +N PP concede e se opções se combinam.	A interface usa o rótulo Aumento. O glossário lista formas verbais.
+Custos	Augment	Ampliar	G0562	aprovado pelo usuário	Conferir o que cada opção muda, seu custo em PP, se as opções se combinam e quando o custo é dispensado.	Usar Ampliar como rótulo e ampliar como verbo.
 Custos	Experience Points / XP	Pontos de Experiência / XP	G0089	pendente	XP tem unidade separada de PP. Preservar a base da cobrança, como por nível ou por poder.	
 Custos	Psionic focus	Foco psiônico	G0585	pendente	Distinguir estar focado de gastar o foco. Registrar quando a condição é verificada.	
 Alcance	Range	Alcance	G0398	pendente	Preservar a categoria e a fórmula, incluindo distância por nível. Manter a unidade nesta etapa.	
@@ -43,6 +43,6 @@ Coerência	Psychokinesis	Psicocinese	G0588	pendente	Usar a mesma forma na ficha 
 Coerência	Psychoportation	Psicoportação	G0590	pendente	Usar a mesma forma na ficha e no filtro após decisão editorial.	A interface usa Psicotransporte.
 Coerência	Wilder	Instintivo	G0594	aprovado pelo usuário	Conservar Wilder como chave da classe. O nome exibido em PT segue decisão editorial.	A tradução PT do SRD usa Psion Selvagem.
 Coerência	Psion	Psiônico	G0582	aprovado pelo usuário	Manter Psion nas chaves e em EN. Usar Psiônico para a classe em PT-BR. Especialidades ficam no acesso.	Psiônico é nome de classe. Em texto corrido, psiônico é adjetivo (G0583).
-Coerência	Display	Exibição	G0566	pendente	É sinal sensorial, como auditivo ou visual, distinto do tempo de manifestação.	Manifestação sensorial é uma proposta de rótulo.
-Coerência	Manifester level / ML	Nível de Manifestador / NM	G0573	pendente	Distinguir nível de manifestador, nível do poder, nível de classe e Dados de Vida.	
+Coerência	Display	Sinal	G0566	aprovado pelo usuário	É o sinal que pode acompanhar um poder. Preservar o tipo de sinal e as condições para percebê-lo ou suprimi-lo.	Rótulo Sinal. Em explicações, sinal sensorial quando o contexto pedir.
+Coerência	Manifester level / ML	Nível de manifestador / NM	G0573	aprovado pelo usuário	Distinguir o nível de manifestador do nível do poder, do nível de classe e dos Dados de Vida.	Usar NM em PT-BR e ML no original em inglês.
 Condições	at least / up to / per / unless / except / or	pelo menos / até / por ou a cada / a menos que / exceto / ou		não se aplica	Preservar mínimo, máximo, unidade, exceção e alternativas. Em aumentos, conferir cada +N PP, número e condição.	Checagem obrigatória de regra. Conferir a que condição cada expressão se aplica.

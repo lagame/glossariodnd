@@ -1,6 +1,6 @@
 # Glossário D&D — revisão pública
 
-1928 verbetes com ID. Aprovação editorial em 19 registros. Os demais 1909 estão pendentes.
+1928 verbetes com ID. Aprovação editorial em 22 registros. Os demais 1906 estão pendentes.
 
 PT-BR vigente indica o termo registrado na base de revisão. O estado de aprovação indica quais termos já foram aprovados. Uma proposta continua em revisão enquanto sua aprovação estiver pendente.
 
@@ -618,18 +618,18 @@ O traço indica campo sem valor disponível.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | G0560 | Ardent | Ardente | Ardente | conferido | pendente | Complete Psionic, pp. 5, 6 | Com página impressa |
 | G0561 | Astral construct | Construto Astral | Construto Astral | conferido | pendente | Expanded Psionics Handbook, p. 77 | Com página impressa |
-| G0562 | Augment | Aprimorar / potencializar por pontos | Aprimorar / potencializar por pontos | conferido | pendente | Expanded Psionics Handbook, p. 76 | Com página impressa |
+| G0562 | Augment | Ampliar | Ampliar | conferido | aprovado pelo usuário | Expanded Psionics Handbook, p. 63 | Com página impressa |
 | G0563 | Clairsentience | Clarissenciência | Clarissenciência | conferido | pendente | Expanded Psionics Handbook, p. 19 | Com página impressa |
 | G0564 | Cognizance crystal | Cristal de consciência | Cristal de consciência | conferido | pendente | Expanded Psionics Handbook, p. 157 | Com página impressa |
 | G0565 | Discipline | Disciplina | Disciplina | conferido | pendente | Expanded Psionics Handbook, p. 56 | Com página impressa |
-| G0566 | Display | Exibição | Exibição | conferido | pendente | Expanded Psionics Handbook, p. 58 | Com página impressa |
+| G0566 | Display | Sinal | Sinal | conferido | aprovado pelo usuário | Expanded Psionics Handbook, p. 58 | Com página impressa |
 | G0567 | Divine mind | Mente Divina | Mente Divina | conferido | pendente | Complete Psionic, p. 9 | Com página impressa |
 | G0568 | Dorje | Dorje | Dorje | conferido | pendente | Expanded Psionics Handbook, p. 157 | Com página impressa |
 | G0569 | Erudite | Erudito | Erudito | conferido | pendente | Complete Psionic, p. 5 | Com página impressa |
 | G0570 | Lurk | Espreitador | Espreitador | conferido | pendente | Complete Psionic, p. 13 | Com página impressa |
 | G0571 | Manifest a power | Manifestar um poder | Manifestar um poder | conferido | pendente | Expanded Psionics Handbook, p. 21 | Com página impressa |
 | G0572 | Manifester | Manifestador | Manifestador | conferido | pendente | Complete Psionic, p. 5 | Com página impressa |
-| G0573 | Manifester level / ML | Nível de Manifestador / NM | Nível de Manifestador / NM | conferido | pendente | Complete Psionic, p. 9 | Com página impressa |
+| G0573 | Manifester level / ML | Nível de manifestador / NM | Nível de manifestador / NM | conferido | aprovado pelo usuário | Complete Psionic, p. 10 | Com página impressa |
 | G0574 | Metacreativity | Metacriatividade | Metacriatividade | conferido | pendente | Expanded Psionics Handbook, p. 21 | Com página impressa |
 | G0575 | Metapsionic feat | Talento Metapsiônico | Talento Metapsiônico | conferido | pendente | Expanded Psionics Handbook, p. 40 | Com página impressa |
 | G0576 | Mind blade | Lâmina mental / lâmina espiritual | Lâmina mental / lâmina espiritual | conferido | pendente | Expanded Psionics Handbook, p. 27 | Com página impressa |
