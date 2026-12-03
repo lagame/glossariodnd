@@ -1,6 +1,6 @@
 # Glossário D&D — revisão pública
 
-1928 verbetes com ID. Aprovação editorial em 23 registros. Os demais 1905 estão pendentes.
+1929 verbetes com ID. Aprovação editorial em 24 registros. Os demais 1905 estão pendentes.
 
 PT-BR vigente indica o termo registrado na base de revisão. O estado de aprovação indica quais termos já foram aprovados. Uma proposta continua em revisão enquanto sua aprovação estiver pendente.
 
@@ -18,6 +18,7 @@ O traço indica campo sem valor disponível.
 | R0006 | Ranger | Ranger | — | conferido | aprovado anteriormente pelo usuário | Player’s Handbook (Premium Edition), pp. 46–48 | Com página impressa |
 | R0007 | Spell slot | Magias por dia / limite diário / magia preparada | — | conferido | aprovado anteriormente pelo usuário | Player’s Handbook (Premium Edition), p. 313 | Com página impressa |
 | R0009 | Player’s Handbook / Dungeon Master’s Guide / Monster Manual | Livro do Jogador / Livro do Mestre / Livro dos Monstros | — | conferido | aprovado anteriormente pelo usuário | Player’s Handbook (Premium Edition), p. 4; Dungeon Master’s Guide (Premium Edition), p. 4; Monster Manual I (Premium Edition), p. 3 | Com página impressa |
+| R0035 | Headband of Intellect | Tiara do Intelecto | Tiara do Intelecto | conferido | aprovado pelo usuário | Dungeon Master’s Guide (Premium Edition), p. 258; Livro do Mestre (Premium, PT-BR), pp. 264, 269 | Com página impressa |
 
 ## 1. Adaptação direta do PDF base para D&amp;D 3.5
 

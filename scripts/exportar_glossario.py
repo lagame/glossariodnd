@@ -68,6 +68,7 @@ TITLE_ALIASES = {
     ),
 }
 DIRECT_TITLES = (
+    "Livro do Mestre (Premium, PT-BR)",
     "Expanded Psionics Handbook", "Complete Psionic", "Serpent Kingdoms",
     "Faiths & Pantheons", "Drow of the Underdark", "Frostburn",
     "City of the Spider Queen", "Champions of Ruin", "Underdark",
